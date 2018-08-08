@@ -1,13 +1,13 @@
-Welcome to the JDollarApps wiki!
+Welcome to the DOTWEB3.0Apps wiki!
 =================================
 
-J$Apps is focused on new type of WALLET1.0 Apps Like JTUBE,etc which is developed
+DOTWEB3.0Apps is focused on new type of WALLET1.0 Apps Like JTUBE,etc which is developed
 
 in DOTWEB3.0 Technology at year 2018 by wilmix jemin j.
 
-J$APPS   is   focused  on  RemoteWebapplication-type2  with WALLETApps.
+DOTWEB3.0APPS   is   focused  on  RemoteWebapplication-type2  with WALLETApps.
 
-J$APPS  WALLET1.0Apps Projects  are
+DOTWEB3.0APPS  WALLET1.0Apps Projects  are
 
 a) JTUBE
 b) JTRAFFIC
